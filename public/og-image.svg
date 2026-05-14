@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="sea" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#d8eef2"/>
+      <stop offset="0.5" stop-color="#f8efe2"/>
+      <stop offset="1" stop-color="#234261"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#sea)"/>
+  <circle cx="930" cy="130" r="88" fill="#d4a75e" opacity="0.9"/>
+  <path d="M0 430 C180 390 310 470 480 430 C650 390 780 470 960 425 C1080 395 1140 410 1200 430 L1200 630 L0 630 Z" fill="#234261" opacity="0.92"/>
+  <path d="M0 470 C210 430 330 510 510 470 C690 430 790 510 990 465 C1090 443 1150 450 1200 470" fill="none" stroke="#f8f4ed" stroke-width="10" opacity="0.85"/>
+  <text x="90" y="225" font-family="Georgia, serif" font-size="92" fill="#234261" font-weight="700">Sea<tspan fill="#b89150" font-style="italic">Stay</tspan><tspan font-size="54">.bg</tspan></text>
+  <text x="96" y="300" font-family="Arial, sans-serif" font-size="34" fill="#234261">Apartments by the sea in Pomorie and Burgas</text>
+  <text x="96" y="352" font-family="Arial, sans-serif" font-size="28" fill="#234261" opacity="0.82">Direct bookings. Quiet seaside stays.</text>
+</svg>
